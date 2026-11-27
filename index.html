@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Camp4.dev</title>
+<title>Camp4.dev — System design &amp; behavioural interview practice</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Interview practice for engineers at every level, from early-career to staff and engineering managers: drills, mock interviews and guided climbs, with an AI coach that explains every miss.">
-<meta property="og:title" content="Camp4.dev">
+<meta property="og:title" content="Camp4.dev — System design &amp; behavioural interview practice">
 <meta property="og:description" content="Interview practice for engineers at every level, with an AI coach that explains every miss.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://camp4.dev">
+<meta property="og:url" content="https://camp4.dev/">
 <meta name="twitter:card" content="summary_large_image">
 
 
@@ -256,6 +256,8 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
   .c4-sumbub::after{display:none}
 }
 </style>
+<style>#app[data-static]{display:none}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://camp4.dev/#org", "name": "Camp4.dev", "url": "https://camp4.dev/", "email": "support@camp4.dev"}, {"@type": "WebSite", "@id": "https://camp4.dev/#website", "name": "Camp4.dev", "url": "https://camp4.dev/", "publisher": {"@id": "https://camp4.dev/#org"}}, {"@type": "WebApplication", "name": "Camp4.dev", "url": "https://app.camp4.dev/", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "description": "Interview practice for engineers at every level, from early-career to staff and engineering managers: drills, mock interviews and guided climbs, with an AI coach that explains every miss.", "publisher": {"@id": "https://camp4.dev/#org"}, "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Pro", "price": "39", "priceCurrency": "USD", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "39", "priceCurrency": "USD", "unitText": "month"}}]}]}</script>
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <meta property="og:image" content="https://camp4.dev/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -263,7 +265,332 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 <link rel="canonical" href="https://camp4.dev/">
 </head>
 <body>
-<div id="app"></div>
+<div id="app" data-static>
+
+<div>
+
+<!-- Sticky bar: the one persistent call to action, once the hero is gone -->
+<div class="c4-sticky ">
+  <div class="c4-wrap">
+    <a href="https://camp4.dev">Camp4.dev</a>
+    <div>
+      <div class="c4-navlinks"><a href="#how" class="c4-navl">How it works</a>
+        <a href="#coach" class="c4-navl">The coach</a>
+        <a href="#covered" class="c4-navl">What's covered</a>
+        <a href="#plans" class="c4-navl">Plans</a></div>
+      <a class="c4-btn c4-primary" href="https://app.camp4.dev/?signup=1">Start free</a>
+    </div>
+  </div>
+</div>
+
+<!-- Hero: the visitor's own hour. Scrolling first dollies the camera into the camp (the stage is
+     sticky for a short stretch), then the forest floor takes over. -->
+<header class="c4-hero ">
+  <div class="c4-stage">
+  <div class="c4-scene" role="img" aria-label="A mountain at , with a trail climbing from a lakeside camp to a flag on the summit"></div>
+  <nav class="c4-wrap" aria-label="Main">
+    <a href="https://camp4.dev">Camp4.dev</a>
+    <div>
+      <div class="c4-navlinks"><a href="#how" class="c4-navl">How it works</a>
+        <a href="#coach" class="c4-navl">The coach</a>
+        <a href="#covered" class="c4-navl">What's covered</a>
+        <a href="#plans" class="c4-navl">Plans</a></div>
+      <a class="c4-btn c4-ghost" href="https://app.camp4.dev">Sign in</a>
+    </div>
+  </nav>
+  <div class="c4-wrap c4-herogrid">
+   <div class="c4-herotext">
+    <h1 class="c4-h1">Climb to your next role.</h1>
+    <p>Interview practice for engineers, engineering managers and everyone in between. Drills, mock interviews and guided climbs, with an AI coach that explains every miss.</p>
+    <div>
+      <a class="c4-btn c4-primary" href="https://app.camp4.dev/?signup=1">Start free</a>
+      <a class="c4-btn c4-ghost c4-heroghost" href="#try">Try a question</a>
+    </div>
+   </div>
+   <div class="c4-herocard c4-perch-host">
+     <div class="c4-perch " aria-hidden="true">
+          <div class="c4-pbubble"></div>
+          <div class="c4-pbex "><img src="/assets/5ec51a04e1fb21af87ac7631132235d3.png" alt="" class="c4-mood"><img src="/assets/347a72a280cc77f376bde2483a13abdc.png" alt="" class="c4-mood"><img src="/assets/724617eeaf8e0471a1502bba7d565c66.png" alt="" class="c4-mood"></div>
+        </div>
+     <div>
+          <div role="tablist" aria-label="Pick your track"><button role="tab" aria-selected="" class="c4-tab" onClick="">Engineer</button><button role="tab" aria-selected="" class="c4-tab" onClick="">Engineering manager</button></div>
+          
+        <div>
+          <p>Drill · System design fundamentals</p>
+          <p class="c4-q">For a social media feed with millions of users, which approach scales better for celebrities with millions of followers?</p>
+          <div><button class="c4-opt" onClick=""><span class="c4-optkey">A</span><span>Store all posts in a single table with no fan-out</span><span></span></button><button class="c4-opt" onClick=""><span class="c4-optkey">B</span><span>Fan-out on read: compute the feed at read time from a list of followed users</span><span></span></button><button class="c4-opt" onClick=""><span class="c4-optkey">C</span><span>Fan-out on write: push posts to all follower inboxes at write time</span><span></span></button><button class="c4-opt" onClick=""><span class="c4-optkey">D</span><span>Pre-compute feeds for all users hourly</span><span></span></button></div>
+          <div class="c4-verdict " aria-live="polite">
+            <span class="c4-stamp "></span>
+            <p>Fan-out on write works for regular users but is prohibitively expensive for celebrities (millions of inbox writes per post). Fan-out on read at query time, or a hybrid (fan-out-on-write for regular users, pull for celebrities), is the standard industry approach.</p>
+            
+          </div>
+        </div>
+      
+
+        </div>
+   </div>
+  </div>
+  <a href="#how" class="c4-cue">Start the climb<br></a>
+  </div>
+</header>
+
+<!-- The climb: every band below is one altitude, and the trail runs through them all -->
+<div class="c4-climb">
+
+
+<!-- Forest floor: how it works -->
+<section id="how" class="c4-band">
+  
+  
+  <div class="c4-wrap">
+    <div class=" c4-rise ">
+      <p>Basecamp · How it works</p>
+      <h2>The route from your first drill to interview day.</h2>
+      <p>Drills pick your next questions from what you keep missing. Climbs give you the route.</p>
+    </div>
+    <div class="c4-perch-host">
+      <div class="c4-perch " aria-hidden="true">
+          <div class="c4-pbubble c4-pb-dark"></div>
+          <div class="c4-pbex "><img src="/assets/5ec51a04e1fb21af87ac7631132235d3.png" alt="" class="c4-mood"><img src="/assets/347a72a280cc77f376bde2483a13abdc.png" alt="" class="c4-mood"><img src="/assets/724617eeaf8e0471a1502bba7d565c66.png" alt="" class="c4-mood"></div>
+        </div>
+      <div class="c4-steps">
+      <article class=" c4-rise ">
+        <div class="c4-stepmark"><span>1</span></div>
+        <h3>Drill</h3>
+        <p>A quick round of questions, graded as you go. Miss one and the coach is right there.</p>
+      </article>
+      <article class=" c4-rise ">
+        <div class="c4-stepmark"><span>2</span></div>
+        <h3>Climb</h3>
+        <p>A route of short readings, with a checkpoint at the end of each leg. Pick it up over a few days.</p>
+      </article>
+      <article class=" c4-rise ">
+        <div class="c4-stepmark"><span>3</span></div>
+        <h3>Mock interview</h3>
+        <p>A full behavioural or system design interview, with the coach as your interviewer.</p>
+      </article>
+      <article class=" c4-rise ">
+        <div class="c4-stepmark"></div>
+        <h3>Interview day</h3>
+        <p>Your cards have been coming back for review the whole way up, so the answers are there when you need them.</p>
+      </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Try a question: card left, words right -->
+  <section id="try" class="c4-band">
+    
+    
+    <div class="c4-wrap c4-split">
+      <div class="c4-perch-host c4-rise ">
+        <div class="c4-perch " aria-hidden="true">
+          <div class="c4-pbubble c4-pb-dark"></div>
+          <div class="c4-pbex "><img src="/assets/5ec51a04e1fb21af87ac7631132235d3.png" alt="" class="c4-mood"><img src="/assets/347a72a280cc77f376bde2483a13abdc.png" alt="" class="c4-mood"><img src="/assets/724617eeaf8e0471a1502bba7d565c66.png" alt="" class="c4-mood"></div>
+        </div>
+        <div>
+          <div role="tablist" aria-label="Pick your track"><button role="tab" aria-selected="" class="c4-tab" onClick="">Engineer</button><button role="tab" aria-selected="" class="c4-tab" onClick="">Engineering manager</button></div>
+          
+        <div>
+          <p>Drill · System design fundamentals</p>
+          <p class="c4-q">For a social media feed with millions of users, which approach scales better for celebrities with millions of followers?</p>
+          <div><button class="c4-opt" onClick=""><span class="c4-optkey">A</span><span>Store all posts in a single table with no fan-out</span><span></span></button><button class="c4-opt" onClick=""><span class="c4-optkey">B</span><span>Fan-out on read: compute the feed at read time from a list of followed users</span><span></span></button><button class="c4-opt" onClick=""><span class="c4-optkey">C</span><span>Fan-out on write: push posts to all follower inboxes at write time</span><span></span></button><button class="c4-opt" onClick=""><span class="c4-optkey">D</span><span>Pre-compute feeds for all users hourly</span><span></span></button></div>
+          <div class="c4-verdict " aria-live="polite">
+            <span class="c4-stamp "></span>
+            <p>Fan-out on write works for regular users but is prohibitively expensive for celebrities (millions of inbox writes per post). Fan-out on read at query time, or a hybrid (fan-out-on-write for regular users, pull for celebrities), is the standard industry approach.</p>
+            
+          </div>
+        </div>
+      
+
+        </div>
+      </div>
+      <div class="c4-first-mobile" class=" c4-rise ">
+        <p>The scree · Try one</p>
+        <h2>Pick an answer. It's graded straight away.</h2>
+        <p>Two real questions from a first drill, one for engineers and one for the people who lead them. Miss one and the coach is a tap away.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The coach: centred, wide, the exchange is the hero of this section -->
+  <section id="coach" class="c4-band">
+    
+    <div class="c4-mist" aria-hidden="true"></div>
+    
+    <div class="c4-wrap">
+      <div class="c4-perch-host c4-rise ">
+        <div class="c4-perch " aria-hidden="true">
+          <div class="c4-pbubble"></div>
+          <div class="c4-pbex "><img src="/assets/5ec51a04e1fb21af87ac7631132235d3.png" alt="" class="c4-mood"><img src="/assets/347a72a280cc77f376bde2483a13abdc.png" alt="" class="c4-mood"><img src="/assets/724617eeaf8e0471a1502bba7d565c66.png" alt="" class="c4-mood"></div>
+        </div>
+        <p>Above the treeline · The coach</p>
+        <h2>Know exactly where you'd lose points.</h2>
+        <p>Miss a question and the coach walks you through why, with the numbers an interviewer would push on. Ask follow-ups until it clicks. In a mock interview it plays the interviewer, then grades you and names the gaps.</p>
+      </div>
+      <div class=" c4-rise ">
+        <figure>
+          <figcaption>
+            <span><span> · Real exchange, trimmed</span><span></span></span>
+            <span role="tablist" aria-label="Coach sessions">
+              <button role="tab" aria-selected="" class="c4-tab" onClick="">Drill debrief</button>
+              <button role="tab" aria-selected="" class="c4-tab" onClick="">Mock interview</button>
+            </span>
+          </figcaption>
+          <div><div><div class="c4-msgw "><div class="c4-bub">Wait, isn't fan-out on write the standard answer here? I'd push the post to every follower's inbox at write time — that's the usual approach for a feed, and it keeps reads cheap. Why is that wrong for this case?</div></div><div class="c4-msgw "><span class="c4-dots " aria-hidden="true"><i></i><i></i><i></i></span><div class="c4-bub">You're right that fan-out on write is the default for most feed designs. This question asks about one specific case, the account with millions of followers, and the write cost grows with follower count. … Take a celebrity with 50 million followers. One post means 50 million inbox inserts. Suppose your feed store absorbs 500k writes per second across the cluster. That single post then occupies the whole cluster for about 100 seconds, and nobody else's posts get delivered during that time. …</div></div><div class="c4-msgw "><div class="c4-bub">Sure, but couldn't we just special-case it — still fan out on write for everyone, and only skip the synchronous push for accounts over some follower threshold? That gets us the cheap-read property almost everywhere without a whole separate read path.</div></div><div class="c4-msgw "><span class="c4-dots " aria-hidden="true"><i></i><i></i><i></i></span><div class="c4-bub">If the celebrity's post still lands in all 50 million inboxes, just from a background queue instead of during the request, the cost has moved but not shrunk. … The 100-second figure from before was cluster throughput, and a queue doesn't change how many writes the cluster has to absorb. You still store 50 million copies, many of them never read, and everyone else's posts wait behind them. …</div></div></div></div>
+          <div aria-hidden="true">
+            <span>Speak</span>
+            <span></span>
+            <span>Send</span>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cards: words left, card right -->
+  <section id="cards" class="c4-band">
+    
+    <div class="c4-mist" aria-hidden="true"></div>
+    
+    <div class="c4-wrap c4-split">
+      <div class=" c4-rise ">
+        <p>The snowline · Cards</p>
+        <h2>What you learn comes back down with you.</h2>
+        <p>From any coach chat, the coach drafts cards and you keep the ones you want. They wait in your Logbook and come back for review until they stick. The one here came out of the debrief above.</p>
+      </div>
+      <div class="c4-perch-host c4-rise ">
+        <div class="c4-perch " aria-hidden="true">
+          <div class="c4-pbubble"></div>
+          <div class="c4-pbex "><img src="/assets/5ec51a04e1fb21af87ac7631132235d3.png" alt="" class="c4-mood"><img src="/assets/347a72a280cc77f376bde2483a13abdc.png" alt="" class="c4-mood"><img src="/assets/724617eeaf8e0471a1502bba7d565c66.png" alt="" class="c4-mood"></div>
+        </div>
+        <div aria-hidden="true"></div>
+        <button class="c4-flip" onClick="" aria-label="Turn the card over">
+          <div class="c4-flip-in ">
+            <article class="c4-face">
+              <span><span>1 of 2 from this chat</span><span>Tap to flip ↻</span></span>
+              <span>Hybrid feed fan-out: push for most accounts, pull for celebrities</span>
+              <span>Push each post into followers' inboxes for ordinary accounts. For the few accounts with millions of followers, store the post once and merge it in when a reader opens the feed.</span>
+              <span><span>system-design</span><span>news-feed</span><span>fan-out</span><span>celebrity-problem</span></span>
+            </article>
+            <article class="c4-face c4-back">
+              <span>Back · Self-test</span>
+              <span>Why doesn't moving a celebrity's fan-out to a background worker solve the core problem?</span>
+              <span>Say it like this: “I'd fan out on write by default. Above a follower threshold I'd skip fan-out and merge those accounts' recent posts into the reader's inbox at read time.”</span>
+            </article>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+<!-- What's covered: white; one real question per area instead of a tag wall -->
+<section id="covered" class="c4-band">
+  
+  <div class="c4-wrap">
+    <div class=" c4-rise ">
+      <p>The range · What's covered</p>
+      <h2>One range, three mountains.</h2>
+    </div>
+    <div class="c4-three">
+      <article class=" c4-rise ">
+        <h3>System design</h3>
+        <p>Design interviews graded on the whole conversation, and climbs through the building blocks underneath.</p>
+        <div>
+          <span>Drill · System design fundamentals</span>
+          <span>Why are stateless application servers easier to scale horizontally than stateful ones?</span>
+        </div>
+      </article>      <article class=" c4-rise ">
+        <h3>Guided climbs</h3>
+        <p>Multi-day climbs up one real design, like a chat system: a short lesson at each camp, a check before you move on, the full interview at the summit.</p>
+        <div>
+          <span>Climb · Design a chat system</span>
+          <span>A client's send times out and it retries. What keeps the conversation from holding two copies of the message?</span>
+        </div>
+      </article>      <article class=" c4-rise ">
+        <h3>Behavioural</h3>
+        <p>The stories every loop asks for, whether you lead people or lead the technical call.</p>
+        <div>
+          <span>Drill · Behavioural</span>
+          <span>A senior engineer reacts defensively whenever you give critical feedback. What is the strongest first move?</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Plans -->
+<section id="plans" class="c4-band">
+  <div class="c4-wrap">
+    <div class=" c4-rise ">
+      <p>Last camp · Plans</p>
+      <h2>Start free. Pro takes you to the summit.</h2>
+    </div>
+    <div>
+      <article class=" c4-rise ">
+        <div><h3>Free</h3><p>$0</p><p>No card needed</p></div>
+        <ul><li><span>1 guided climb a month</span></li><li><span>10 cards a day</span></li><li><span>Drills and mock interviews with a monthly coach allowance</span></li></ul>
+        <div><a class="c4-btn c4-primary" href="https://app.camp4.dev/?signup=1">Start free</a></div>
+      </article>
+      <article class=" c4-rise ">
+        <div><h3>Pro</h3><p>$39<span> / month</span></p><p>or $99 for 3 months, about $33 a month<br>or $349 a year, about $29 a month</p></div>
+        <ul><li><span>Unlimited climbs</span></li><li><span>Unlimited cards</span></li><li><span>30 times the coach allowance of Free</span></li></ul>
+        <div><a class="c4-btn c4-secondary" href="https://app.camp4.dev">Go Pro</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- Summit: whatever hour you started at, you reach the top as the sun comes up. The dawn layers
+     fade in over the night ones as you scroll the last stretch. -->
+<section id="summit">
+  <div aria-hidden="true"></div>
+  <div aria-hidden="true"></div>
+  <div class="c4-wrap">
+    <p class=" c4-rise ">Summit</p>
+    <h2 class=" c4-rise ">Your first drill takes a few minutes.</h2>
+    <div class=" c4-rise "><a class="c4-btn c4-primary" href="https://app.camp4.dev/?signup=1">Start free</a></div>
+  </div>
+  <div class="c4-sumscene">
+    <div class="c4-layers">
+      <div>
+        <img class="c4-layer" alt="" src="/assets/4bfec27530976266a54a7b14516ed515.png">
+        
+      </div>
+      <div>
+        <img class="c4-layer" alt="" src="/assets/6017c4b0bd3e4b8f9e62100d7be0f68e.png">
+        
+      </div>
+      <div>
+        <div class="c4-perch " aria-hidden="true">
+          <div class="c4-pbubble c4-sumbub"></div>
+          <div class="c4-pbex">
+            <img src="/assets/ad3818fac9cbb4592b9f953ad149c31b.png" alt="" class="c4-mood">
+            <img src="/assets/347a72a280cc77f376bde2483a13abdc.png" alt="" class="c4-mood">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<footer>
+  <div class="c4-wrap">
+    <span>Camp4.dev</span>
+    <div>
+      <a href="https://app.camp4.dev">Sign in</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+      <a href="mailto:support@camp4.dev">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</div>
+</div>
 <template id="dc-tpl">
 
 <div style="font-family: 'Sora', ui-sans-serif, system-ui, sans-serif; color: #11181C; background: #FFFFFF">

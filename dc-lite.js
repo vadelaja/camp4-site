@@ -131,9 +131,14 @@
     });
   };
 
+  // The root may hold a hidden static copy of the page for crawlers that don't run scripts
+  // (export.py writes it); the live page replaces it.
   window.dcMount = function (rootId, tplId, Component, props) {
+    var root = document.getElementById(rootId);
+    root.textContent = '';
+    root.removeAttribute('data-static');
     var comp = new Component(props);
-    var view = new View(document.getElementById(rootId), document.getElementById(tplId), comp);
+    var view = new View(root, document.getElementById(tplId), comp);
     comp.__view = view;
     view.render();
     if (comp.componentDidMount) comp.componentDidMount();
