@@ -5,7 +5,7 @@ a{color:var(--brand)}
 header,main,footer{max-width:720px;margin:0 auto;padding:0 20px}
 header{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{display:flex;align-items:center;gap:9px;font:700 19px/1 'Outfit',system-ui,sans-serif;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
-.brand svg{width:22px;height:25px}
+.brand svg{width:30px;height:25px}
 h1,h2{font-family:'Outfit',system-ui,sans-serif;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
 h1{font-size:clamp(30px,5vw,40px);margin:32px 0 6px}
 h2{font-size:21px;margin:36px 0 8px}

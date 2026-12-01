@@ -61,8 +61,8 @@ html,body,.c4-climb{overflow-x:clip}
 .c4-move{position:absolute;inset:0;pointer-events:none}
 .climb-art.rest *{animation-play-state:paused !important}
 @media (prefers-reduced-motion: reduce){.c4-move *{animation:none !important}.c4-move .cross{display:none}}
-.c4-logo .h{fill:#2c6859;opacity:.55}.c4-logo .k{fill:#ffffff}
-.c4-ondark .c4-logo .h,.c4-sticky.dark .c4-logo .h,footer .c4-logo .h{fill:#75b8a5}.c4-ondark .c4-logo .k,.c4-sticky.dark .c4-logo .k,footer .c4-logo .k{fill:#0e2027}
+.c4-logo .r{fill:#2c6859;opacity:.75}.c4-logo .h{fill:#2c6859;opacity:.55}.c4-logo .k{fill:#ffffff}
+.c4-ondark .c4-logo .h,.c4-sticky.dark .c4-logo .h,footer .c4-logo .h{fill:#75b8a5}.c4-ondark .c4-logo .r,.c4-sticky.dark .c4-logo .r,footer .c4-logo .r{fill:#75b8a5;opacity:.45}.c4-ondark .c4-logo .k,.c4-sticky.dark .c4-logo .k,footer .c4-logo .k{fill:#0e2027}
 .c4-scene{position:absolute;inset:0;z-index:0;overflow:hidden}
 .c4-scene>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .c4-move>svg{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
@@ -599,7 +599,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 <!-- Sticky bar: the one persistent call to action, once the hero is gone -->
 <div ref="{{barRef}}" class="c4-sticky {{stickyOn}}">
   <div class="c4-wrap" style="display: flex; align-items: center; justify-content: space-between; height: 58px; max-width: 1180px">
-    <a href="https://camp4.dev" style="display: flex; align-items: center; gap: 9px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; color: inherit; text-decoration: none"><svg class="c4-logo" width="21" height="24" viewBox="0 90 344 396" aria-hidden="true"><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</a>
+    <a href="https://camp4.dev" style="display: flex; align-items: center; gap: 9px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; color: inherit; text-decoration: none"><svg class="c4-logo" width="28" height="24" viewBox="0 90 468 396" aria-hidden="true"><path class="r" d="M376 232 L468 392 L302 392 Z"></path><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</a>
     <div style="display: flex; align-items: center; gap: 6px">
       <div class="c4-navlinks"><a href="#how" class="c4-navl">How it works</a>
         <a href="#coach" class="c4-navl">The coach</a>
@@ -616,7 +616,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
   <div class="c4-stage" style="background: {{hero.sky}}">
   <div ref="{{sceneRef}}" class="c4-scene" role="img" aria-label="A mountain at {{hero.name}}, with a trail climbing from a lakeside camp to a flag on the summit"></div>
   <nav class="c4-wrap" style="position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; max-width: 1180px" aria-label="Main">
-    <a href="https://camp4.dev" style="display: flex; align-items: center; gap: 9px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.02em; color: inherit; text-decoration: none"><svg class="c4-logo" width="21" height="24" viewBox="0 90 344 396" aria-hidden="true"><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</a>
+    <a href="https://camp4.dev" style="display: flex; align-items: center; gap: 9px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 19px; letter-spacing: -0.02em; color: inherit; text-decoration: none"><svg class="c4-logo" width="28" height="24" viewBox="0 90 468 396" aria-hidden="true"><path class="r" d="M376 232 L468 392 L302 392 Z"></path><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</a>
     <div style="display: flex; align-items: center; gap: 6px">
       <div class="c4-navlinks"><a href="#how" class="c4-navl">How it works</a>
         <a href="#coach" class="c4-navl">The coach</a>
@@ -947,7 +947,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 
 <footer ref="{{footRef}}" style="background: #1A2731; color: rgb(236 244 240 / 0.8)">
   <div class="c4-wrap" style="padding-top: 18px; padding-bottom: 36px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; font-size: 13px">
-    <span style="display: flex; align-items: center; gap: 8px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 15px; color: #ECF4F0"><svg class="c4-logo" width="21" height="24" viewBox="0 90 344 396" aria-hidden="true"><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</span>
+    <span style="display: flex; align-items: center; gap: 8px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 15px; color: #ECF4F0"><svg class="c4-logo" width="28" height="24" viewBox="0 90 468 396" aria-hidden="true"><path class="r" d="M376 232 L468 392 L302 392 Z"></path><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</span>
     <div style="display: flex; flex-wrap: wrap; gap: 24px">
       <a href="https://app.camp4.dev" style="color: inherit; text-decoration: none">Sign in</a>
       <a href="/privacy/" style="color: inherit; text-decoration: none">Privacy</a>
