@@ -40,6 +40,9 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;fon
 .c4-herotext > div{justify-content:flex-start !important}
 
 .c4-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.c4-trylinks{display:flex;flex-wrap:wrap;gap:8px}
+.c4-trylink{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgb(52 121 104 / 0.3);background:rgb(52 121 104 / 0.06);color:#215448 !important;font-family:'Outfit',ui-sans-serif,system-ui,sans-serif;font-weight:600;font-size:14px;text-decoration:none;transition:background .2s}
+.c4-trylink:hover{background:rgb(52 121 104 / 0.14)}
 .c4-h1{font-size:54px;max-width:18ch}
 .c4-hero{position:relative;height:calc(max(min(100vh,1100px),680px) + 380px)}
 .c4-stage{position:sticky;top:0;height:min(100vh,1100px);min-height:680px;overflow:hidden}
@@ -519,6 +522,10 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
         </div>
       </article>
     </div>
+    <div class=" c4-rise ">
+      <p>Try the first leg of a design climb free, no account needed.</p>
+      <div class="c4-trylinks"><a class="c4-trylink" href="https://app.camp4.dev/try/chat">Design a chat system</a><a class="c4-trylink" href="https://app.camp4.dev/try/tinyurl">URL shortener</a><a class="c4-trylink" href="https://app.camp4.dev/try/rate-limiter">Rate limiter</a><a class="c4-trylink" href="https://app.camp4.dev/try/twitter">Twitter</a><a class="c4-trylink" href="https://app.camp4.dev/try">See all climbs →</a></div>
+    </div>
   </div>
 </section>
 
@@ -885,6 +892,10 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
           <span style="font-family: 'Literata', Georgia, serif; font-size: 15px; line-height: 1.55; color: #11181C">A senior engineer reacts defensively whenever you give critical feedback. What is the strongest first move?</span>
         </div>
       </article>
+    </div>
+    <div class=" c4-rise {{rv.covered}}" style="transition-delay: 360ms; display: flex; flex-direction: column; gap: 12px; padding-top: 8px">
+      <p style="margin: 0; font-size: 16px; line-height: 1.65; color: #3E4A46">Try the first leg of a design climb free, no account needed.</p>
+      <div class="c4-trylinks"><a class="c4-trylink" href="https://app.camp4.dev/try/chat">Design a chat system</a><a class="c4-trylink" href="https://app.camp4.dev/try/tinyurl">URL shortener</a><a class="c4-trylink" href="https://app.camp4.dev/try/rate-limiter">Rate limiter</a><a class="c4-trylink" href="https://app.camp4.dev/try/twitter">Twitter</a><a class="c4-trylink" href="https://app.camp4.dev/try">See all climbs →</a></div>
     </div>
   </div>
 </section>
