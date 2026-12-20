@@ -12,8 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&amp;family=Outfit:wght@500;600;700&amp;family=Sora:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 body{margin:0;background:#FFFFFF}
 a{color:#215448}a:hover{color:#183F36}
@@ -276,7 +275,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 <div>
 
 <!-- Sticky bar: the one persistent call to action, once the hero is gone -->
-<div class="c4-sticky ">
+<nav class="c4-sticky " aria-label="Sticky">
   <div class="c4-wrap">
     <a href="https://camp4.dev">Camp4.dev</a>
     <div>
@@ -287,7 +286,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
       <a class="c4-btn c4-primary" href="https://app.camp4.dev/?signup=1">Start free</a>
     </div>
   </div>
-</div>
+</nav>
 
 <!-- Hero: the visitor's own hour. Scrolling first dollies the camera into the camp (the stage is
      sticky for a short stretch), then the forest floor takes over. -->
@@ -341,7 +340,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 </header>
 
 <!-- The climb: every band below is one altitude, and the trail runs through them all -->
-<div class="c4-climb">
+<main class="c4-climb">
 
 
 <!-- Forest floor: how it works -->
@@ -586,7 +585,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
     </div>
   </div>
 </section>
-</div>
+</main>
 
 <footer>
   <div class="c4-wrap">
@@ -607,7 +606,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 <div style="font-family: 'Sora', ui-sans-serif, system-ui, sans-serif; color: #11181C; background: #FFFFFF">
 
 <!-- Sticky bar: the one persistent call to action, once the hero is gone -->
-<div ref="{{barRef}}" class="c4-sticky {{stickyOn}}">
+<nav ref="{{barRef}}" class="c4-sticky {{stickyOn}}" aria-label="Sticky">
   <div class="c4-wrap" style="display: flex; align-items: center; justify-content: space-between; height: 58px; max-width: 1180px">
     <a href="https://camp4.dev" style="display: flex; align-items: center; gap: 9px; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; color: inherit; text-decoration: none"><svg class="c4-logo" width="28" height="24" viewBox="0 90 468 396" aria-hidden="true"><path class="r" d="M376 232 L468 392 L302 392 Z"></path><path d="M0 486 Q60 296 262 90 L344 486 Z" fill="currentColor"></path><circle class="h" cx="256" cy="290" r="58"></circle><circle class="k" cx="256" cy="290" r="29"></circle></svg>Camp4.dev</a>
     <div style="display: flex; align-items: center; gap: 6px">
@@ -618,7 +617,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
       <a class="c4-btn c4-primary" href="https://app.camp4.dev/?signup=1" style="min-height: 40px">Start free</a>
     </div>
   </div>
-</div>
+</nav>
 
 <!-- Hero: the visitor's own hour. Scrolling first dollies the camera into the camp (the stage is
      sticky for a short stretch), then the forest floor takes over. -->
@@ -683,7 +682,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
 </header>
 
 <!-- The climb: every band below is one altitude, and the trail runs through them all -->
-<div class="c4-climb" ref="{{climbRef}}">
+<main class="c4-climb" ref="{{climbRef}}">
 <svg ref="{{trailSvgRef}}" class="c4-trail" width="1" height="1" aria-hidden="true">
   <path ref="{{trailBgRef}}" fill="none" stroke="#9C9580" stroke-width="1.6" stroke-dasharray="5 7" stroke-linecap="round" opacity="0.35"></path>
   <path ref="{{trailRef}}" fill="none" stroke="#C8902E" stroke-width="2" stroke-linecap="round"></path>
@@ -957,7 +956,7 @@ h1,h2{text-wrap:balance}p{text-wrap:pretty}
     </div>
   </div>
 </section>
-</div>
+</main>
 
 <footer ref="{{footRef}}" style="background: #1A2731; color: rgb(236 244 240 / 0.8)">
   <div class="c4-wrap" style="padding-top: 18px; padding-bottom: 36px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between; font-size: 13px">
