@@ -1148,9 +1148,25 @@ class Component extends DCLogic {
     const tp = this.r.trail;
     if (tp) {
       tp.setAttribute('d', d);
-      // sample once so the beacon can find "the point at this height" cheaply on every scroll
+      // sample once so the beacon can find "the point at this height" cheaply on every scroll.
+      // One segment at a time: Chrome walks a path from its start on every getPointAtLength, so ~1,500
+      // samples of the whole page-long trail froze the page for over a second (Lighthouse's long task).
       const L = tp.getTotalLength(); const smp = []; let maxY = -1;
-      for (let l = 0; l <= L; l += 6) { const p = tp.getPointAtLength(l); maxY = Math.max(maxY, p.y); smp.push([l, p.x, maxY, p.y]); }
+      const tok = d.match(/[A-Za-z]|-?[\d.]+/g), seg = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      tp.parentNode.appendChild(seg);
+      let i = 0, at = [0, 0], off = 0, l = 0;
+      while (i < tok.length) {
+        const c = tok[i++], n = [];
+        while (i < tok.length && !/[A-Za-z]/.test(tok[i])) n.push(tok[i++]);
+        if (c !== 'M') {
+          seg.setAttribute('d', 'M' + at.join(' ') + ' ' + c + n.join(' '));
+          const sl = seg.getTotalLength();
+          for (; l <= off + sl; l += 6) { const p = seg.getPointAtLength(l - off); maxY = Math.max(maxY, p.y); smp.push([l, p.x, maxY, p.y]); }
+          off += sl;
+        }
+        at = n.slice(-2);
+      }
+      seg.remove();
       this.samples = smp; this.trailLen = L;
     }
   }
